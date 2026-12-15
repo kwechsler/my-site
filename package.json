@@ -1,0 +1,16 @@
+{
+  "name": "my-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "jant migrate --local && node scripts/dev.mjs",
+    "deploy": "jant deploy",
+    "reset-password": "jant reset-password"
+  },
+  "dependencies": {
+    "@jant/core": "^1.6.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.76.0"
+  }
+}
